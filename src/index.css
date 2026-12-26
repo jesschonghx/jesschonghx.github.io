@@ -1,6 +1,35 @@
 @import "tailwindcss";
 @import "../assets/css/styles.css";
 
+.butterfly-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  visibility: hidden;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.butterfly-cursor svg {
+  display: block;
+  transform: translate(-50%, -50%);
+}
+
+.butterfly-wing {
+  transform-origin: 18px 19px;
+  animation: butterfly-flutter 0.4s steps(2, end) infinite alternate;
+}
+
+@keyframes butterfly-flutter {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0.55); }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html.butterfly-active, html.butterfly-active * { cursor: none !important; }
+}
+
 @custom-variant dark (&:is(.dark *));
 
 :root {
@@ -131,6 +160,92 @@
   font-weight: 600;
   line-height: 1;
   padding: 0.55rem 0.75rem;
+}
+
+.project-container {
+  background-color: #fffdf8;
+  background-image:
+    linear-gradient(90deg, rgba(222, 163, 141, 0.07) 50%, transparent 50%),
+    linear-gradient(rgba(222, 163, 141, 0.07) 50%, transparent 50%);
+  background-size: 48px 48px;
+}
+
+.tools-section {
+  background-color: #fffdf8;
+  background-image:
+    linear-gradient(90deg, rgba(222, 163, 141, 0.07) 50%, transparent 50%),
+    linear-gradient(rgba(222, 163, 141, 0.07) 50%, transparent 50%);
+  background-size: 48px 48px;
+  padding: 4rem 0 3rem;
+  overflow: hidden;
+}
+
+.tools-label {
+  margin: 0 0 1.25rem;
+  text-align: center;
+  color: #77716a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.tools-carousel {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+.tools-track {
+  display: flex;
+  width: max-content;
+  animation: tools-scroll 30s linear infinite;
+}
+
+.tools-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-shrink: 0;
+  min-width: 100vw;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tools-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  color: #171717;
+  font-size: clamp(1.05rem, 1.5vw, 1.4rem);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tools-list img {
+  width: clamp(1.5rem, 2.2vw, 2rem);
+  height: clamp(1.5rem, 2.2vw, 2rem);
+  object-fit: contain;
+}
+
+.tools-list img.lyssna-logo {
+  width: 7.5rem;
+  height: 2rem;
+}
+
+.tools-carousel:hover .tools-track {
+  animation-play-state: paused;
+}
+
+@keyframes tools-scroll {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tools-track { animation: none; width: 100%; }
+  .tools-list { flex-wrap: wrap; justify-content: center; gap: 0.75rem 0; }
+  .tools-list[aria-hidden="true"] { display: none; }
 }
 
 @media (max-width: 768px) {

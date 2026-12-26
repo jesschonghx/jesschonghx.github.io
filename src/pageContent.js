@@ -57,7 +57,7 @@ export const pages = {
     <!-- Banner  -->
     <div class="banner">
       <div class="banner-left">
-        <img id="banner-left-image" src="assets/images/banner_left_image.svg" />
+        <img id="banner-left-image" src="assets/images/banner_left_image.svg?v=2" />
         <img id="banner-left-gif" src="assets/images/flower.gif" />
       </div>
       <div class="banner-right">
@@ -77,6 +77,29 @@ export const pages = {
         <img id="banner-right-line" src="assets/images/banner_right_line.svg" />
       </div>
     </div>
+    <section class="tools-section" aria-label="Tools I use">
+      <p class="tools-label">Tools I use</p>
+      <div class="tools-carousel">
+        <div class="tools-track">
+          <ul class="tools-list">
+            <li><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/OpenAI_logo_2025_%28symbol%29.svg" alt="" /><span>ChatGPT</span></li>
+            <li><img src="https://cdn.simpleicons.org/claude/D97757" alt="" /><span>Claude</span></li>
+            <li><img src="assets/fontawesome/fontawesome-free-6.7.2-desktop/svgs/brands/figma.svg" alt="" /><span>Figma</span></li>
+            <li><img src="https://cdn.simpleicons.org/vercel/000000" alt="" /><span>Vercel</span></li>
+            <li><img class="lyssna-logo" src="https://dka575ofm4ao0.cloudfront.net/pages-transactional_logos/retina/49539/Lyssna_Logo_006E75-a705839f-b6c9-4654-80f8-5bcaa056a8d0.png" alt="Lyssna" /></li>
+            <li><img src="https://cdn.simpleicons.org/miro/050038" alt="" /><span>Miro</span></li>
+          </ul>
+          <ul class="tools-list" aria-hidden="true">
+            <li><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/OpenAI_logo_2025_%28symbol%29.svg" alt="" /><span>ChatGPT</span></li>
+            <li><img src="https://cdn.simpleicons.org/claude/D97757" alt="" /><span>Claude</span></li>
+            <li><img src="assets/fontawesome/fontawesome-free-6.7.2-desktop/svgs/brands/figma.svg" alt="" /><span>Figma</span></li>
+            <li><img src="https://cdn.simpleicons.org/vercel/000000" alt="" /><span>Vercel</span></li>
+            <li><img class="lyssna-logo" src="https://dka575ofm4ao0.cloudfront.net/pages-transactional_logos/retina/49539/Lyssna_Logo_006E75-a705839f-b6c9-4654-80f8-5bcaa056a8d0.png" alt="Lyssna" /></li>
+            <li><img src="https://cdn.simpleicons.org/miro/050038" alt="" /><span>Miro</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
     <!-- Projects -->
     <div class="project-container">
       <!-- work navigation bar links here -->
@@ -1780,9 +1803,23 @@ export const pages = {
       </h3>
     </div>
 
-    <img id="workshop-image8" src="assets/images/pricing_workshop_image8.png" />
+    <img id="workshop-image8" src="assets/images/pricing_workshop_image8.png" alt="Prototype screens for a renewal worklist and quotation summary" />
 
     <div class="workshop-container">
+      <div class="project-overview-container">
+        <div>
+          <p class="overview-title">Project</p>
+          <p class="overview-description">Corporate insurance renewal pricing</p>
+        </div>
+        <div>
+          <p class="overview-title">Key Activities</p>
+          <p class="overview-description">Discovery research, workshop co-facilitation, journey mapping, synthesis and prototyping</p>
+        </div>
+        <div>
+          <p class="overview-title">Scope</p>
+          <p class="overview-description">Five markets, around 15 workshop participants</p>
+        </div>
+      </div>
       <div
         class="project-description-container"
         data-aos="fade-up"
@@ -1791,8 +1828,8 @@ export const pages = {
         <h3 class="project-description-title">The Challenge</h3>
         <p class="project-description-text">
           AIA's five markets — Corporate Solutions, Hong Kong, Thailand,
-          Singapore and Malaysia approached corporate insurance renewals
-          differently. Each with their own tools, data sources, pricing
+          Singapore and Malaysia — approached corporate insurance renewals
+          differently, each with its own tools, data sources, pricing
           methods and approval processes.
         </p>
         <p class="project-description-text">
@@ -1804,8 +1841,8 @@ export const pages = {
         </p>
         <p class="project-description-text underbold">
           <span class="bold">Our goal:</span> To understand current pricing
-          renewal processes and ultimately create a solution to be useful
-          for the different markets.
+          renewal processes and identify a product direction that could
+          support the different markets.
         </p>
       </div>
 
@@ -1843,7 +1880,7 @@ export const pages = {
         data-aos="fade-up"
         data-aos-duration="750"
       >
-        <img id="workshop-image9" src="assets/images/pricing_workshop_image9.png" />
+        <img id="workshop-image9" src="assets/images/pricing_workshop_image9.png" alt="Questionnaire used to gather information about each market's renewal process" />
         <p class="image-caption">
           Lyssna questionnaire that was sent out to the markets
         </p>
@@ -1860,14 +1897,21 @@ export const pages = {
           Co-designing the Ideal Workflow on Workshop Day
         </h3>
         <p class="project-description-text">
-          Representatives from all five markets came together for a
-          full-day, in-person workshop to collaboratively shape their ideal
-          renewal workflows.
+          Around 15 representatives from five markets came together for a
+          full-day, in-person workshop to collaboratively envision their ideal
+          renewal experience.
         </p>
         <p class="project-description-text">
-          Using Miro, each market mapped its envisioned future-state
-          journey, identifying opportunities to streamline processes,
-          address pain points and improve decision-making.
+          <strong>First Half — Validate &amp; Ideate</strong><br />
+          Participants revisited and validated their current-state journeys,
+          then used identified pain points and <em>How Might We</em> questions
+          to brainstorm opportunities for improvement.
+        </p>
+        <p class="project-description-text">
+          <strong>Second Half — Envision the Future</strong><br />
+          Building on these ideas, each market co-created its North Star
+          Customer Journey Map (CJM), outlining an ideal future-state renewal
+          experience.
         </p>
       </div>
 
@@ -1876,8 +1920,8 @@ export const pages = {
         data-aos="fade-up"
         data-aos-duration="750"
       >
-        <img id="workshop-image3" src="assets/images/pricing_workshop_image3.jpg" />
-        <p class="image-caption">Actual day workshop conducted in July 2026</p>
+        <img id="workshop-image3" src="assets/images/pricing_workshop_image3.jpg" alt="Participants collaborating during the in-person workshop" />
+        <p class="image-caption">Cross-market workshop, July 2026</p>
       </div>
 
       <div
@@ -1885,8 +1929,8 @@ export const pages = {
         data-aos="fade-up"
         data-aos-duration="750"
       >
-        <img id="workshop-image10" src="assets/images/pricing_workshop_image10.png" />
-        <p class="image-caption">Miro Board for each market to work on</p>
+        <img id="workshop-image10" src="assets/images/pricing_workshop_image10.png" alt="Miro board used by markets to map their renewal journeys" />
+        <p class="image-caption">The Miro board used for each market's journey mapping</p>
       </div>
 
       <img class="dot-separator" src="assets/images/dot_separator.svg" />
@@ -1898,9 +1942,34 @@ export const pages = {
       >
         <h3 class="project-description-title">Pain Points Identified Across BUs</h3>
         <p class="project-description-text">
-          Although the BUs followed different processes, recurring challenges
-          emerged as they go through the renewal process from Understanding
-          to Deliver.
+          Although the business units followed different renewal processes,
+          recurring challenges emerged across four stages of the journey:
+        </p>
+        <ul class="bullet-point-container">
+          <li class="project-description-text bullet-point">
+            <strong>Understand:</strong> Teams lacked early visibility into
+            renewals and had to navigate varying case complexities, fragmented
+            data and disconnected tools.
+          </li>
+          <li class="project-description-text bullet-point">
+            <strong>Analyse:</strong> Pricing assumptions and decisions were
+            difficult to trace, while benefit changes and negotiations often
+            led to repeated pricing work.
+          </li>
+          <li class="project-description-text bullet-point">
+            <strong>Decide:</strong> The rationale behind the final commercial
+            position was not always explicit, particularly when it differed
+            from the technical indication.
+          </li>
+          <li class="project-description-text bullet-point">
+            <strong>Deliver:</strong> Different audiences needed tailored
+            explanations and outputs from the same analysis.
+          </li>
+        </ul>
+        <p class="project-description-text">
+          Together, these findings highlighted opportunities to improve
+          visibility, reduce repeated work and make decisions easier to
+          understand and communicate.
         </p>
       </div>
 
@@ -1909,8 +1978,8 @@ export const pages = {
         data-aos="fade-up"
         data-aos-duration="750"
       >
-        <img id="workshop-image11" src="assets/images/pricing_workshop_image11.png" />
-        <p class="image-caption">Cross-market themes across the renewal process</p>
+        <a href="assets/images/pricing_workshop_image11.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size cross-market pain points diagram (opens in a new tab)"><img id="workshop-image11" src="assets/images/pricing_workshop_image11.png" alt="Eight cross-market pain points grouped across the understand, analyse, decide and deliver stages" /></a>
+        <p class="image-caption">Eight shared problem areas across the renewal process · <a href="assets/images/pricing_workshop_image11.png" target="_blank" rel="noopener noreferrer">View full-size diagram (opens in a new tab)</a></p>
       </div>
 
       <img class="dot-separator" src="assets/images/dot_separator.svg" />
@@ -1926,7 +1995,7 @@ export const pages = {
           journey, combining five ideal workflows into one shared framework
           while preserving market-specific flexibility.
         </p>
-        <ol>
+        <ol class="journey-steps">
           <li>
             Start &amp; Prioritise — Identify upcoming renewals, urgency and
             ownership.
@@ -1963,8 +2032,8 @@ export const pages = {
         data-aos="fade-up"
         data-aos-duration="750"
       >
-        <img id="workshop-image12" src="assets/images/pricing_workshop_image12.png" />
-        <p class="image-caption">Constructed a customer journey map</p>
+        <a href="assets/images/pricing_workshop_image12.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size future-state journey map (opens in a new tab)"><img id="workshop-image12" src="assets/images/pricing_workshop_image12.png" alt="Six-stage future-state journey map showing team goals, activities, friction and potential product support" /></a>
+        <p class="image-caption">The shared journey maps team goals, friction and potential product support across six stages · <a href="assets/images/pricing_workshop_image12.png" target="_blank" rel="noopener noreferrer">View full-size map (opens in a new tab)</a></p>
       </div>
 
       <img class="dot-separator" src="assets/images/dot_separator.svg" />
@@ -1977,6 +2046,22 @@ export const pages = {
         <h3 class="project-description-title">
           From Research Insights to a Pitch-Ready Prototype
         </h3>
+        <p class="project-description-text">
+          I independently built an interactive prototype with Claude Code and
+          Codex to make the future-state journey tangible for stakeholder
+          discussions. The concept connected research findings to potential
+          product support:
+        </p>
+        <p class="project-description-text"><strong>From limited visibility to a renewal worklist.</strong><br />
+          A prioritised queue brings upcoming renewals and cases needing
+          attention into view, responding to the difficulty of planning early.</p>
+        <p class="project-description-text"><strong>From different audience needs to a shareable quotation.</strong><br />
+          A quotation view brings the proposed premium, scenario comparison
+          and commercial terms together to support communication of the renewal position.</p>
+        <p class="project-description-text">
+          These are proposed responses explored in a pitch-ready prototype;
+          they are not evidence of a launched or validated product.
+        </p>
       </div>
 
       <div
@@ -1984,8 +2069,8 @@ export const pages = {
         data-aos="fade-up"
         data-aos-duration="750"
       >
-        <img id="workshop-image13" src="assets/images/pricing_workshop_image13.png" />
-        <p class="image-caption">Preview of Vibe-coded future state prototype</p>
+        <img id="workshop-image13" src="assets/images/pricing_workshop_image13.png" alt="Prototype screens showing a prioritised renewal worklist and a quotation summary" />
+        <p class="image-caption">Prototype concepts: renewal worklist and quotation summary</p>
       </div>
 
       <img class="dot-separator" src="assets/images/dot_separator.svg" />

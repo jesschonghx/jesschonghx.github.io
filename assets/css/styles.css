@@ -111,11 +111,24 @@ li {
 
 /* Banner start */
 .banner {
+  position: relative;
   display: inline-flex;
   width: 100%;
-  background-color: #f5f0e7;
+  background-color: #faf1df;
   padding-top: 8vw;
   padding-bottom: 4vw;
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 26px;
+  background: radial-gradient(circle at 24px 0, #faf1df 23px, #e1c58f 23.5px, #e1c58f 24px, transparent 24.5px) repeat-x;
+  background-size: 48px 26px;
+  pointer-events: none;
 }
 
 .banner-left {
@@ -474,6 +487,12 @@ li {
   color: #646464;
 }
 
+.image-caption a,
+.image-caption a:visited {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .dot-separator {
   width: 100%;
   margin: 0 auto;
@@ -510,6 +529,11 @@ li {
 .numbered-list {
   margin: 0.5vw 0;
   line-height: 1.1;
+}
+
+.journey-steps {
+  list-style: decimal outside;
+  padding-left: 1.5em;
 }
 
 .bullet-header {
@@ -745,7 +769,7 @@ footer {
   .banner {
     display: block;
     width: 100%;
-    background-color: #f5f0e7;
+    background-color: #faf1df;
     padding-top: 20vw;
     padding-bottom: 15vw;
   }
