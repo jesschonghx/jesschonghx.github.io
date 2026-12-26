@@ -26,7 +26,6 @@ export const pages = {
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="collapse"
           data-bs-target="#navbarNavAltMarkup"
           aria-controls="navbarNavAltMarkup"
           aria-expanded="false"
@@ -279,7 +278,6 @@ export const pages = {
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="collapse"
           data-bs-target="#navbarNavAltMarkup"
           aria-controls="navbarNavAltMarkup"
           aria-expanded="false"
@@ -956,7 +954,6 @@ export const pages = {
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="collapse"
           data-bs-target="#navbarNavAltMarkup"
           aria-controls="navbarNavAltMarkup"
           aria-expanded="false"
@@ -1325,7 +1322,6 @@ export const pages = {
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="collapse"
           data-bs-target="#navbarNavAltMarkup"
           aria-controls="navbarNavAltMarkup"
           aria-expanded="false"
@@ -1772,7 +1768,6 @@ export const pages = {
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="collapse"
           data-bs-target="#navbarNavAltMarkup"
           aria-controls="navbarNavAltMarkup"
           aria-expanded="false"

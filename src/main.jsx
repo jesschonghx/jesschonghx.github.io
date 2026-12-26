@@ -120,6 +120,20 @@ function App() {
 
   useEffect(() => {
     const handleClick = (event) => {
+      const menuButton = event.target.closest(".navbar-toggler");
+      if (menuButton) {
+        const menu = document.getElementById(menuButton.getAttribute("aria-controls"));
+        const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isOpen));
+        menu?.classList.toggle("show", !isOpen);
+        return;
+      }
+
+      if (event.target.closest(".navbar-collapse a")) {
+        document.querySelector(".navbar-collapse")?.classList.remove("show");
+        document.querySelector(".navbar-toggler")?.setAttribute("aria-expanded", "false");
+      }
+
       const anchor = event.target.closest('a[href^="#"]');
       if (anchor) {
         const target = document.querySelector(anchor.getAttribute("href"));
