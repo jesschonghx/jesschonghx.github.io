@@ -84,16 +84,20 @@ export const pages = {
           <ul class="tools-list">
             <li><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/OpenAI_logo_2025_%28symbol%29.svg" alt="" /><span>ChatGPT</span></li>
             <li><img src="https://cdn.simpleicons.org/claude/D97757" alt="" /><span>Claude</span></li>
-            <li><img src="assets/fontawesome/fontawesome-free-6.7.2-desktop/svgs/brands/figma.svg" alt="" /><span>Figma</span></li>
+            <li><img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="" /><span>Figma</span></li>
             <li><img src="https://cdn.simpleicons.org/vercel/000000" alt="" /><span>Vercel</span></li>
+            <li><img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" alt="" /><span>Visual Studio Code</span></li>
+            <li><img src="assets/fontawesome/fontawesome-free-6.7.2-desktop/svgs/brands/github.svg" alt="" /><span>GitHub</span></li>
             <li><img class="lyssna-logo" src="https://dka575ofm4ao0.cloudfront.net/pages-transactional_logos/retina/49539/Lyssna_Logo_006E75-a705839f-b6c9-4654-80f8-5bcaa056a8d0.png" alt="Lyssna" /></li>
             <li><img src="https://cdn.simpleicons.org/miro/050038" alt="" /><span>Miro</span></li>
           </ul>
           <ul class="tools-list" aria-hidden="true">
             <li><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/OpenAI_logo_2025_%28symbol%29.svg" alt="" /><span>ChatGPT</span></li>
             <li><img src="https://cdn.simpleicons.org/claude/D97757" alt="" /><span>Claude</span></li>
-            <li><img src="assets/fontawesome/fontawesome-free-6.7.2-desktop/svgs/brands/figma.svg" alt="" /><span>Figma</span></li>
+            <li><img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="" /><span>Figma</span></li>
             <li><img src="https://cdn.simpleicons.org/vercel/000000" alt="" /><span>Vercel</span></li>
+            <li><img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" alt="" /><span>Visual Studio Code</span></li>
+            <li><img src="assets/fontawesome/fontawesome-free-6.7.2-desktop/svgs/brands/github.svg" alt="" /><span>GitHub</span></li>
             <li><img class="lyssna-logo" src="https://dka575ofm4ao0.cloudfront.net/pages-transactional_logos/retina/49539/Lyssna_Logo_006E75-a705839f-b6c9-4654-80f8-5bcaa056a8d0.png" alt="Lyssna" /></li>
             <li><img src="https://cdn.simpleicons.org/miro/050038" alt="" /><span>Miro</span></li>
           </ul>

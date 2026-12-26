@@ -183,11 +183,9 @@
 .tools-label {
   margin: 0 0 1.25rem;
   text-align: center;
-  color: #77716a;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  color: #282828;
+  font-size: 1.05rem;
+  font-weight: 400;
 }
 
 .tools-carousel {
@@ -213,25 +211,36 @@
 }
 
 .tools-list li {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 0.65rem;
   padding: 1.5rem clamp(1.5rem, 4vw, 4rem);
-  color: #171717;
-  font-size: clamp(1.05rem, 1.5vw, 1.4rem);
-  font-weight: 700;
+  color: #55515b;
+  font-size: 24px;
+  font-weight: 400;
   white-space: nowrap;
 }
 
+.tools-list li::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #a855d4;
+}
+
 .tools-list img {
-  width: clamp(1.5rem, 2.2vw, 2rem);
-  height: clamp(1.5rem, 2.2vw, 2rem);
+  width: 24px;
+  height: 24px;
   object-fit: contain;
 }
 
 .tools-list img.lyssna-logo {
-  width: 7.5rem;
-  height: 2rem;
+  width: 5.625rem;
+  height: 24px;
 }
 
 .tools-carousel:hover .tools-track {
