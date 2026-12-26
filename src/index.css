@@ -222,16 +222,6 @@
   white-space: nowrap;
 }
 
-.tools-list li::after {
-  content: "";
-  position: absolute;
-  right: -3px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #a855d4;
-}
-
 .tools-list img {
   width: 24px;
   height: 24px;
